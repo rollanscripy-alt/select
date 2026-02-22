@@ -1,0 +1,30 @@
+#header{
+    color: brown;
+    text-align: center;
+}
+
+
+.highlight{
+    color: blue;
+    text-align: center;
+}
+
+.elemets{
+    color: aqua;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    color: red;
+}
+
+
+.highlight {
+    color: green;
+}
+
+
+#main-title {
+    color: blue;
+}
